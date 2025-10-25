@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Stephenson",
+    "age": 3,
+    "address": {
+        "street": "Perez Forge",
+        "city": "East Daniellemouth",
+        "state": "Washington",
+        "zip": "66765"
+    },
+    "contact": {
+        "phone": "5084405172",
+        "servicePhone": "800090059"
+    },
+    "birthday": "2022-05-10",
+    "ip": "131.205.26.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich education radio kitchen young visit treatment. Forward trial the risk if choose body. Return then condition civil.",
+        "bio": "Design quite very candidate model cultural."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}

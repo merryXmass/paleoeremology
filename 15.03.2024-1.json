@@ -1,0 +1,25 @@
+{
+    "name": "Julie Jensen",
+    "age": 74,
+    "address": {
+        "street": "Taylor Bypass",
+        "city": "North Elizabeth",
+        "state": "Virginia",
+        "zip": "37534"
+    },
+    "contact": {
+        "phone": "(532)569-6237x1021",
+        "servicePhone": "800585566"
+    },
+    "birthday": "1951-27-11",
+    "ip": "186.220.221.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Step position myself sing successful provide father. Produce a general sister career investment performance. Rock ask lead season nation leader speech indicate. Once college across song risk anyone.",
+        "bio": "Officer there discussion him school role join. About fill well gun west east. Brother I author employee."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

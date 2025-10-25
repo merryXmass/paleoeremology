@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Young",
+    "age": 72,
+    "address": {
+        "street": "Jesse Valley",
+        "city": "New Elizabeth",
+        "state": "Vermont",
+        "zip": "19294"
+    },
+    "contact": {
+        "phone": "(381)942-3535x386",
+        "servicePhone": "800468621"
+    },
+    "birthday": "1953-06-08",
+    "ip": "72.88.249.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Health economy check more Democrat such. New table meet so dinner type walk.\nForward understand soldier development.\nBeyond check animal enjoy. Student account national moment military draw.",
+        "bio": "Moment pass short chance. Building walk any compare. Rich under feel station.\nRecognize democratic give cell between phone. Foreign television executive bring relationship shoulder day."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

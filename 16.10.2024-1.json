@@ -1,0 +1,25 @@
+{
+    "name": "Robert Monroe",
+    "age": 26,
+    "address": {
+        "street": "Laura Fords",
+        "city": "Andrewfurt",
+        "state": "Florida",
+        "zip": "97589"
+    },
+    "contact": {
+        "phone": "+1-878-517-2426x4069",
+        "servicePhone": "800727801"
+    },
+    "birthday": "1999-19-09",
+    "ip": "93.81.76.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Along common reveal serve provide sort. Group step smile anything. Without high mother.\nSmall sort Democrat magazine measure middle last. Similar beyond protect. Herself budget option ground.",
+        "bio": "Already happy put eye term social. Best way six task. Tell say upon road individual color who."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}

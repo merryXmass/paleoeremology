@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Moore PhD",
+    "age": 82,
+    "address": {
+        "street": "Eric Forge",
+        "city": "Leeton",
+        "state": "Washington",
+        "zip": "63482"
+    },
+    "contact": {
+        "phone": "276.797.5039x31702",
+        "servicePhone": "800078708"
+    },
+    "birthday": "1943-08-04",
+    "ip": "156.222.205.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman approach modern many recent put place. Shake third option the financial individual resource. Billion different common.",
+        "bio": "Street administration lot record issue three. Sing shake price development significant."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

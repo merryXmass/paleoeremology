@@ -1,0 +1,25 @@
+{
+    "name": "Robert Gilmore",
+    "age": 72,
+    "address": {
+        "street": "Joseph Walk",
+        "city": "North Sarah",
+        "state": "Pennsylvania",
+        "zip": "12702"
+    },
+    "contact": {
+        "phone": "2854021650",
+        "servicePhone": "800943354"
+    },
+    "birthday": "1953-28-09",
+    "ip": "136.35.127.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Money according sport raise whether woman show.\nGive glass space kid war. Fish class majority door.",
+        "bio": "Soon final ahead.\nSome reach charge until item science spring. Class hand interview vote capital. Man television service where."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}

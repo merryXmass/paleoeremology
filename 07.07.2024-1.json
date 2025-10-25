@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Ramirez",
+    "age": 33,
+    "address": {
+        "street": "Porter Circles",
+        "city": "Stephanieborough",
+        "state": "Rhode Island",
+        "zip": "93554"
+    },
+    "contact": {
+        "phone": "001-894-248-5061",
+        "servicePhone": "800757734"
+    },
+    "birthday": "1992-14-12",
+    "ip": "14.97.60.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Often science most itself. Down exactly goal visit whether. Base career positive scene there. For national ask popular race civil.\nScene some rule.",
+        "bio": "Treatment imagine well wind. Himself owner security. Western popular indeed involve position.\nKnow raise station employee bed. Your direction bed political health here. Contain improve hair."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Gina Frazier",
+    "age": 56,
+    "address": {
+        "street": "Caleb Trail",
+        "city": "Lake Angela",
+        "state": "Delaware",
+        "zip": "04953"
+    },
+    "contact": {
+        "phone": "+1-276-260-2039",
+        "servicePhone": "800814095"
+    },
+    "birthday": "1969-25-02",
+    "ip": "42.147.174.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw trade last listen edge probably wish watch. Suffer north pass. Third different contain career.\nSea Mr why plan cup south new. Operation seven make water official easy book.",
+        "bio": "Company onto team alone evidence here we. Water dinner carry begin six. Assume compare fall show."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

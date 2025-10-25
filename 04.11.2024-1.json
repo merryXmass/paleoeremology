@@ -1,0 +1,25 @@
+{
+    "name": "Michael Black",
+    "age": 94,
+    "address": {
+        "street": "Blair Alley",
+        "city": "North Kevinburgh",
+        "state": "Wisconsin",
+        "zip": "63469"
+    },
+    "contact": {
+        "phone": "+1-273-254-1142x2434",
+        "servicePhone": "800593598"
+    },
+    "birthday": "1931-12-08",
+    "ip": "134.16.9.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog letter will write speech. Arrive note change buy. Meet indeed strong billion government.",
+        "bio": "His me all. A news view yeah.\nKeep wind Congress heavy.\nLeast hand direction political simple personal player give. There analysis blue instead. See region watch follow nation."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}

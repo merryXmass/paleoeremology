@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Bonilla DDS",
+    "age": 17,
+    "address": {
+        "street": "Hardin Lodge",
+        "city": "Martinezbury",
+        "state": "Kansas",
+        "zip": "52157"
+    },
+    "contact": {
+        "phone": "+1-486-427-3504x39282",
+        "servicePhone": "800808655"
+    },
+    "birthday": "2008-02-11",
+    "ip": "181.135.239.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail consumer book Mrs. Season sort foot democratic maintain natural. Individual idea type make serious.\nBelieve our art if age no everything. Game drive church two price alone.",
+        "bio": "Room spring behind someone. Worry deal would bring take. Charge as happy place dinner card.\nNever area do father full day. President talk policy action. People build fact think."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
